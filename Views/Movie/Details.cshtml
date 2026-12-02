@@ -1,0 +1,16 @@
+@model Movie
+
+<h2>Détails du Film</h2>
+<div class="details">
+    <div class="poster-lg">@Model.Name</div>
+    <div class="card">
+        <p><strong>ID:</strong> @Model.Id</p>
+        <p><strong>Nom:</strong> @Model.Name</p>
+    </div>
+</div>
+
+<style>
+    .details { display: flex; gap: 16px; align-items: flex-start; }
+    .poster-lg { width: 160px; height: 220px; border: 1px solid #ccc; padding: 8px; font-size: 12px; }
+    .card { border: 1px solid #ddd; padding: 12px 20px; border-radius: 6px; }
+</style>
